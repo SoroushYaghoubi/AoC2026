@@ -1,8 +1,23 @@
 {
   "enable_format": true,
-  "enable_semantic_tokens": true,
-  "enable_document_symbols": true,
   "enable_hover": true,
-  "enable_snippets": true,
-  "enable_inlay_hints": true
+  "enable_semantic_tokens": false,
+  "enable_document_symbols": true,
+
+  "enable_inlay_hints_params": false,
+  "enable_inlay_hints_default_params": false,
+  "enable_inlay_hints_implicit_return": false,
+  "enable_inlay_hints_optional_result": false,
+
+  "enable_snippets": false,
+  "enable_procedure_snippet": false,
+  "enable_fake_methods": false,
+  "enable_auto_import": false,
+  "enable_comp_lit_signature_help": false,
+
+  "enable_document_highlights": false,
+  "enable_document_links": false,
+  "enable_unused_imports_reporting": false,
+
+  "enable_checker_only_saved": true
 }
